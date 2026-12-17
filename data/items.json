@@ -1,5 +1,213 @@
 [
   {
+    "id": "dd219ead61639052",
+    "channel": "github",
+    "title": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "points": 1319,
+    "comments": 0,
+    "publishedAt": "2026-12-17T12:49:46.177Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 82,
+    "tags": [
+      "AI"
+    ],
+    "author": "HTML"
+  },
+  {
+    "id": "ea09a78c238cc5be",
+    "channel": "v2ex",
+    "title": "做了个开源 Mac 桌宠，打字时猫和狗会打拳，改用语音它俩还在打",
+    "url": "https://www.v2ex.com/t/1265542",
+    "summary": "浏览器里直接玩 https://keykin.defiabell.com/ ，手机也能点。网页版只响应页面里的操作。\r\n\r\n第一版做了四个 3D 模型，按键时头和身体会晃，四肢却没什么动作。后来换成 2D，每场对决用了 16 个姿势。按 A 橘猫出拳，L 是对手还击，空格放大招。\r\n\r\n我平时用微信输入法，按右 Opt",
+    "author": "defiabell",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T12:41:19.000Z",
+    "collectedAt": "2026-12-17T12:49:46.489Z",
+    "heat": 37,
+    "tags": [
+      "AI",
+      "开源"
+    ]
+  },
+  {
+    "id": "9bbc97ec97193223",
+    "channel": "v2ex",
+    "title": "C 盘只剩 3 个 G，我却一个文件都不敢删，于是写了个工具",
+    "url": "https://www.v2ex.com/t/1265540",
+    "summary": "上个月 C 盘又红了。\r\n\r\n我按文件夹大小排了一遍，前几名是这些：\r\n\r\n```\r\n.cache\\huggingface        41 GB\r\n.ollama\\models            33 GB\r\nAppData\\Local\\pnpm        18 GB\r\n.cargo + .rustup",
+    "author": "paulloo",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T11:31:56.000Z",
+    "collectedAt": "2026-12-17T12:49:46.489Z",
+    "heat": 33,
+    "tags": [
+      "工具"
+    ]
+  },
+  {
+    "id": "d1b8579871216497",
+    "channel": "v2ex",
+    "title": "做了个可审计的问数 Agent：模型只提意图，SQL 由平台编译和裁决",
+    "url": "https://www.v2ex.com/t/1265539",
+    "summary": "做数据分析工具的人大概都遇到过这种场面：业务问「这个月华东为什么掉」，模型给一段 SQL，跑出来掉 18%，看着挺像那么回事。但财务口径是按 `pay_time` 归属月份、用扣掉退款和折扣的净额，实际只掉了 4%。\r\n\r\n错不可怕，可怕的是没人看得出来错。会话一关，SQL 没了，口径藏在模型的隐式理解里，审计的时候手",
+    "author": "xiaour",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T11:25:21.000Z",
+    "collectedAt": "2026-12-17T12:49:46.489Z",
+    "heat": 36,
+    "tags": [
+      "AI",
+      "工具"
+    ]
+  },
+  {
+    "id": "2123ae372726f471",
+    "channel": "v2ex",
+    "title": "为什么我们开源了 Mirabase：构建多 Agent 协作的共享上下文层",
+    "url": "https://www.v2ex.com/t/1265538",
+    "summary": "我们近期正式开源了 Mirabase。\r\n\r\n这是一套面向多 Agent 协作网络（Agentic Network）的共享上下文基础设施，将版本化文件系统、知识库、长期记忆与 Context Compiler（上下文编译器）融为一体。它的目标是让不同 AI Agent 始终基于同一份最新事实协同工作，建立起跨节点的“全",
+    "author": "Coaku",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T11:21:45.000Z",
+    "collectedAt": "2026-12-17T12:49:46.489Z",
+    "heat": 36,
+    "tags": [
+      "AI",
+      "开源"
+    ]
+  },
+  {
+    "id": "c9a470352951ee05",
+    "channel": "v2ex",
+    "title": "winFloat：把 windows 上的任意画面变成画中画，可能是你的下一个日常工具[不送码🤪开源]",
+    "url": "https://www.v2ex.com/t/1265529",
+    "summary": "![](https://cdn.jsdelivr.net/gh/lyfZhixing/winfloat@v0.1.0/docs/assets/winfloat-01-hero-overview.gif) \r\n\r\n\r\n![](https://cdn.jsdelivr.net/gh/lyfZhixing/winfloat@",
+    "author": "yanxiansheng",
+    "points": 2,
+    "comments": 2,
+    "publishedAt": "2026-12-17T10:33:33.000Z",
+    "collectedAt": "2026-12-17T12:49:46.489Z",
+    "heat": 67,
+    "tags": [
+      "工具",
+      "开源"
+    ]
+  },
+  {
+    "id": "bf2080cc4cf70cad",
+    "channel": "v2ex",
+    "title": "你用 AI 对过话、写过代码，试过亲手训一个模型吗？一个市场人花 7 分钟训出思维分身「折光 Refract-14B」（附在线试玩）",
+    "url": "https://www.v2ex.com/t/1265524",
+    "summary": "你用 AI 对过话，用它改过方案、画过图，甚至让它帮你写过代码——**但你试过亲手“训”一个只属于自己的模型吗？**\r\n\r\n作为一个平时做市场与商业一线工作、并非算法科班出身的人，以前一听到“训练模型”，脑子里浮现的都是成排的显卡机柜、满屏梯度公式和遥不可及的算力账单。直到我被通用大模型同一种点评句式折磨了太多次：",
+    "author": "lzhi",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T10:00:32.000Z",
+    "collectedAt": "2026-12-17T12:49:46.489Z",
+    "heat": 32,
+    "tags": [
+      "AI"
+    ]
+  },
+  {
+    "id": "cc28eb2e7b967b44",
+    "channel": "v2ex",
+    "title": "靠近解锁 | 开源\r\nAndroid 设备自动解锁 Mac",
+    "url": "https://www.v2ex.com/t/1265520",
+    "summary": "一个自用的小工具\r\npromo-poster.png https://i.imgur.com/twGpzdV.png \r\n地址：https://github.com/lei1024/proximity-unlock",
+    "author": "flashdiko",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T09:19:59.000Z",
+    "collectedAt": "2026-12-17T12:49:46.489Z",
+    "heat": 35,
+    "tags": [
+      "工具",
+      "开源"
+    ]
+  },
+  {
+    "id": "ee6314c5e43cc3fc",
+    "channel": "sspai",
+    "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+    "url": "https://sspai.com/post/99910",
+    "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。查看全文",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T09:18:05.000Z",
+    "collectedAt": "2026-12-17T12:49:47.407Z",
+    "heat": 28,
+    "tags": []
+  },
+  {
+    "id": "99cc4fc9cf47fe17",
+    "channel": "v2ex",
+    "title": "基于书法的理念，自己做了套等宽编程字体，叫「梢 Mono」",
+    "url": "https://www.v2ex.com/t/1265518",
+    "summary": "编程 10 多年了，以前一直喜欢用 Monaco，MonoLisa，Consolas，Inconsolata 之类的字体，也会尝试一些手写字体，但是手写过于跳脱，用久了会觉得花哨；规整的字体工整，但是看久了又会觉得无聊。\r\n\r\n找了很久也找不到自己满意的字体，突然想到为什么不自己做一套呢？刚好我以前学过书法，用钢笔写下",
+    "author": "ZiChun",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T09:10:03.000Z",
+    "collectedAt": "2026-12-17T12:49:46.489Z",
+    "heat": 28,
+    "tags": []
+  },
+  {
+    "id": "9b9ee4a93a568550",
+    "channel": "v2ex",
+    "title": "开源了一个本地与局域网 NAS 短视频滑动播放器 AIxPlayer（Flutter + libmpv），无广防社死",
+    "url": "https://www.v2ex.com/t/1265513",
+    "summary": "平时 NAS（SMB / WebDAV）和手机本地攒了不少竖屏或短视频，用传统播放器只能一个个点开看，切来切去很麻烦，于是用 Flutter 写了一个开源、离线优先的抖音式滑动播放器 **AIxPlayer**（GPL-3.0）。\r\n\r\nGitHub 仓库：https://github.com/youppos/AIxP",
+    "author": "youppos",
+    "points": 1,
+    "comments": 1,
+    "publishedAt": "2026-12-17T08:56:59.000Z",
+    "collectedAt": "2026-12-17T12:49:46.489Z",
+    "heat": 55,
+    "tags": [
+      "AI",
+      "开源"
+    ]
+  },
+  {
+    "id": "88b7119ab147243c",
+    "channel": "v2ex",
+    "title": "终端摸鱼小游戏：赛马",
+    "url": "https://www.v2ex.com/t/1265511",
+    "summary": "灵感来自 https://www.v2ex.com/t/1265312 ，向 @bibizhang 老哥致谢\r\n\r\n一行终端命令即可加入\r\n\r\n```\r\nssh -p 2222 你的昵称@riverjam.club\r\n```\r\n\r\n加入后输入指令 `derby` 即可开启赛马模式\r\n\r\n## 怎么玩\r\n\r\n每 2 分钟",
+    "author": "NYCCCCCC",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T08:55:09.000Z",
+    "collectedAt": "2026-12-17T12:49:46.489Z",
+    "heat": 31,
+    "tags": [
+      "趣味"
+    ]
+  },
+  {
+    "id": "1d906e22c06eebab",
+    "channel": "sspai",
+    "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+    "url": "https://sspai.com/post/120090",
+    "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。查看全文",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T06:16:18.000Z",
+    "collectedAt": "2026-12-17T12:49:47.407Z",
+    "heat": 30,
+    "tags": [
+      "AI"
+    ]
+  },
+  {
     "id": "6254a540c0026c21",
     "channel": "v2ex",
     "title": "我是大嘴，把你电脑中不需要的文件交给我！",
@@ -10,7 +218,7 @@
     "comments": 1,
     "publishedAt": "2026-12-17T05:16:50.000Z",
     "collectedAt": "2026-12-17T05:37:54.820Z",
-    "heat": 53,
+    "heat": 49,
     "tags": [
       "工具"
     ]
@@ -26,7 +234,7 @@
     "comments": 0,
     "publishedAt": "2026-12-17T05:13:40.000Z",
     "collectedAt": "2026-12-17T05:37:54.820Z",
-    "heat": 40,
+    "heat": 36,
     "tags": [
       "AI",
       "工具",
@@ -44,7 +252,7 @@
     "comments": 0,
     "publishedAt": "2026-12-17T05:10:04.000Z",
     "collectedAt": "2026-12-17T05:37:54.820Z",
-    "heat": 33,
+    "heat": 29,
     "tags": [
       "开源"
     ]
@@ -60,7 +268,7 @@
     "comments": 0,
     "publishedAt": "2026-12-17T05:06:50.000Z",
     "collectedAt": "2026-12-17T05:37:54.820Z",
-    "heat": 36,
+    "heat": 33,
     "tags": [
       "AI",
       "开源"
@@ -77,7 +285,7 @@
     "comments": 1,
     "publishedAt": "2026-12-17T05:03:26.000Z",
     "collectedAt": "2026-12-17T05:37:54.820Z",
-    "heat": 53,
+    "heat": 49,
     "tags": [
       "AI"
     ]
@@ -93,7 +301,7 @@
     "comments": 0,
     "publishedAt": "2026-12-17T05:00:50.000Z",
     "collectedAt": "2026-12-17T05:37:54.820Z",
-    "heat": 36,
+    "heat": 33,
     "tags": [
       "AI",
       "开源"
@@ -110,7 +318,7 @@
     "comments": 2,
     "publishedAt": "2026-12-17T04:45:14.000Z",
     "collectedAt": "2026-12-17T05:37:54.820Z",
-    "heat": 68,
+    "heat": 64,
     "tags": [
       "AI",
       "开源"
@@ -127,7 +335,7 @@
     "comments": 0,
     "publishedAt": "2026-12-17T04:31:50.000Z",
     "collectedAt": "2026-12-17T05:37:54.820Z",
-    "heat": 33,
+    "heat": 29,
     "tags": [
       "AI"
     ]
@@ -141,8 +349,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-17T04:24:13.000Z",
-    "collectedAt": "2026-12-17T05:37:55.664Z",
-    "heat": 29,
+    "collectedAt": "2026-12-17T12:49:47.407Z",
+    "heat": 26,
     "tags": []
   },
   {
@@ -156,7 +364,7 @@
     "comments": 3,
     "publishedAt": "2026-12-17T03:54:24.000Z",
     "collectedAt": "2026-12-17T05:37:54.820Z",
-    "heat": 76,
+    "heat": 72,
     "tags": [
       "AI",
       "开源"
@@ -173,7 +381,7 @@
     "comments": 0,
     "publishedAt": "2026-12-17T03:42:40.000Z",
     "collectedAt": "2026-12-17T05:37:54.820Z",
-    "heat": 32,
+    "heat": 29,
     "tags": [
       "趣味"
     ]
@@ -187,11 +395,37 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-17T03:30:39.000Z",
-    "collectedAt": "2026-12-17T05:37:55.664Z",
-    "heat": 32,
+    "collectedAt": "2026-12-17T12:49:47.407Z",
+    "heat": 28,
     "tags": [
       "工具"
     ]
+  },
+  {
+    "id": "1a5068ec6cb37f53",
+    "channel": "producthunt",
+    "title": "Hermes Mobile",
+    "url": "https://www.producthunt.com/products/hermes-4",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T02:43:15.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 25,
+    "tags": []
+  },
+  {
+    "id": "e8c27d03af7d1a88",
+    "channel": "producthunt",
+    "title": "Google Maps Driving Simulator",
+    "url": "https://www.producthunt.com/products/google-maps-driving-simulator",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-17T01:04:35.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 24,
+    "tags": []
   },
   {
     "id": "7bb2313676f1310b",
@@ -202,8 +436,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-17T00:40:09.000Z",
-    "collectedAt": "2026-12-17T05:37:55.664Z",
-    "heat": 31,
+    "collectedAt": "2026-12-17T12:49:47.407Z",
+    "heat": 27,
     "tags": [
       "AI"
     ]
@@ -217,8 +451,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-16T23:54:15.000Z",
-    "collectedAt": "2026-12-17T05:37:54.812Z",
-    "heat": 30,
+    "collectedAt": "2026-12-17T12:49:46.349Z",
+    "heat": 27,
     "tags": [
       "AI"
     ]
@@ -232,8 +466,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-16T22:17:40.000Z",
-    "collectedAt": "2026-12-17T05:37:54.812Z",
-    "heat": 29,
+    "collectedAt": "2026-12-17T12:49:46.349Z",
+    "heat": 26,
     "tags": [
       "AI"
     ]
@@ -249,9 +483,37 @@
     "comments": 0,
     "publishedAt": "2026-12-16T20:50:06.000Z",
     "collectedAt": "2026-12-16T22:59:14.742Z",
-    "heat": 29,
+    "heat": 25,
     "tags": [
       "工具"
+    ]
+  },
+  {
+    "id": "d762dcf582a92d1e",
+    "channel": "producthunt",
+    "title": "Caramel-2",
+    "url": "https://www.producthunt.com/products/caramel-2-3",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-16T17:50:12.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 21,
+    "tags": []
+  },
+  {
+    "id": "2fdb06d80638e8df",
+    "channel": "producthunt",
+    "title": "Mailspring 2.0",
+    "url": "https://www.producthunt.com/products/mailspring",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-16T16:40:35.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 24,
+    "tags": [
+      "AI"
     ]
   },
   {
@@ -263,8 +525,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-16T16:35:00.000Z",
-    "collectedAt": "2026-12-17T05:37:54.812Z",
-    "heat": 23,
+    "collectedAt": "2026-12-17T12:49:46.349Z",
+    "heat": 20,
     "tags": []
   },
   {
@@ -278,7 +540,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T15:59:25.000Z",
     "collectedAt": "2026-12-16T22:59:14.742Z",
-    "heat": 30,
+    "heat": 27,
     "tags": [
       "工具",
       "开源"
@@ -295,7 +557,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T15:53:55.000Z",
     "collectedAt": "2026-12-16T22:59:14.742Z",
-    "heat": 30,
+    "heat": 27,
     "tags": [
       "工具",
       "开源"
@@ -312,7 +574,20 @@
     "comments": 7,
     "publishedAt": "2026-12-16T15:45:38.000Z",
     "collectedAt": "2026-12-16T22:59:14.742Z",
-    "heat": 83,
+    "heat": 80,
+    "tags": []
+  },
+  {
+    "id": "bfb557b062b94c57",
+    "channel": "producthunt",
+    "title": "ZPLAYER",
+    "url": "https://www.producthunt.com/products/zplayer",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-16T15:28:29.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 20,
     "tags": []
   },
   {
@@ -326,7 +601,7 @@
     "comments": 2,
     "publishedAt": "2026-12-16T15:18:19.000Z",
     "collectedAt": "2026-12-16T22:59:14.742Z",
-    "heat": 58,
+    "heat": 55,
     "tags": [
       "趣味"
     ]
@@ -340,8 +615,8 @@
     "points": 12710,
     "comments": 0,
     "publishedAt": "2026-12-16T15:16:16.342Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 93,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 90,
     "tags": [
       "AI",
       "工具",
@@ -358,8 +633,8 @@
     "points": 1071,
     "comments": 0,
     "publishedAt": "2026-12-16T15:16:16.342Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 73,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 70,
     "tags": [
       "AI"
     ],
@@ -374,8 +649,8 @@
     "points": 1082,
     "comments": 0,
     "publishedAt": "2026-12-16T15:16:16.342Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 77,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 74,
     "tags": [
       "AI",
       "开源"
@@ -391,8 +666,8 @@
     "points": 907,
     "comments": 0,
     "publishedAt": "2026-12-16T15:16:16.342Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 76,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 73,
     "tags": [
       "AI",
       "工具"
@@ -410,7 +685,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T15:09:01.000Z",
     "collectedAt": "2026-12-16T22:59:14.742Z",
-    "heat": 26,
+    "heat": 23,
     "tags": [
       "教程"
     ]
@@ -426,7 +701,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T14:55:23.000Z",
     "collectedAt": "2026-12-16T22:59:14.742Z",
-    "heat": 29,
+    "heat": 26,
     "tags": [
       "AI",
       "开源"
@@ -443,11 +718,26 @@
     "comments": 0,
     "publishedAt": "2026-12-16T14:36:36.000Z",
     "collectedAt": "2026-12-16T22:59:14.742Z",
-    "heat": 32,
+    "heat": 30,
     "tags": [
       "AI",
       "工具",
       "开源"
+    ]
+  },
+  {
+    "id": "4ca2cabbe579a165",
+    "channel": "producthunt",
+    "title": "Clueso AI",
+    "url": "https://www.producthunt.com/products/clueso",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-16T14:23:43.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 23,
+    "tags": [
+      "AI"
     ]
   },
   {
@@ -461,8 +751,24 @@
     "comments": 0,
     "publishedAt": "2026-12-16T14:20:39.000Z",
     "collectedAt": "2026-12-16T22:59:14.742Z",
-    "heat": 22,
+    "heat": 19,
     "tags": []
+  },
+  {
+    "id": "cb32bd551f6e1b32",
+    "channel": "github",
+    "title": "SirilLM/siri-llm",
+    "url": "https://github.com/SirilLM/siri-llm",
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "points": 1138,
+    "comments": 0,
+    "publishedAt": "2026-12-16T14:01:50Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 70,
+    "tags": [
+      "AI"
+    ],
+    "author": "JavaScript"
   },
   {
     "id": "7677fc1610a5374c",
@@ -475,7 +781,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T13:47:47.000Z",
     "collectedAt": "2026-12-16T22:59:14.742Z",
-    "heat": 26,
+    "heat": 23,
     "tags": [
       "工具"
     ]
@@ -491,10 +797,25 @@
     "comments": 0,
     "publishedAt": "2026-12-16T13:24:38.000Z",
     "collectedAt": "2026-12-16T15:16:16.671Z",
-    "heat": 29,
+    "heat": 26,
     "tags": [
       "AI",
       "工具"
+    ]
+  },
+  {
+    "id": "41c4a58ff9905cd4",
+    "channel": "producthunt",
+    "title": "Gemini Decision 2",
+    "url": "https://www.producthunt.com/products/gemini-decision-2",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-16T12:45:34.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 22,
+    "tags": [
+      "AI"
     ]
   },
   {
@@ -508,7 +829,7 @@
     "comments": 5,
     "publishedAt": "2026-12-16T12:25:17.000Z",
     "collectedAt": "2026-12-16T15:16:16.671Z",
-    "heat": 77,
+    "heat": 74,
     "tags": [
       "AI"
     ]
@@ -524,7 +845,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T12:04:41.000Z",
     "collectedAt": "2026-12-16T15:16:16.671Z",
-    "heat": 28,
+    "heat": 25,
     "tags": [
       "AI",
       "趣味"
@@ -541,7 +862,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T11:40:11.000Z",
     "collectedAt": "2026-12-16T15:16:16.671Z",
-    "heat": 31,
+    "heat": 28,
     "tags": [
       "AI",
       "工具",
@@ -559,9 +880,37 @@
     "comments": 1,
     "publishedAt": "2026-12-16T11:09:48.000Z",
     "collectedAt": "2026-12-16T15:16:16.671Z",
-    "heat": 44,
+    "heat": 42,
     "tags": [
       "工具"
+    ]
+  },
+  {
+    "id": "d4b4684cac90b966",
+    "channel": "producthunt",
+    "title": "Tonen",
+    "url": "https://www.producthunt.com/products/tonen",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-16T09:16:34.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 18,
+    "tags": []
+  },
+  {
+    "id": "f504cf01e8fbf7f0",
+    "channel": "producthunt",
+    "title": "Aina Ring",
+    "url": "https://www.producthunt.com/products/dune-4",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-16T07:36:15.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 20,
+    "tags": [
+      "AI"
     ]
   },
   {
@@ -573,8 +922,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-16T07:23:01.000Z",
-    "collectedAt": "2026-12-17T05:37:55.664Z",
-    "heat": 23,
+    "collectedAt": "2026-12-17T12:49:47.407Z",
+    "heat": 20,
     "tags": [
       "AI"
     ]
@@ -588,8 +937,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-16T06:47:30.000Z",
-    "collectedAt": "2026-12-17T05:37:55.664Z",
-    "heat": 19,
+    "collectedAt": "2026-12-17T12:49:47.407Z",
+    "heat": 17,
     "tags": []
   },
   {
@@ -602,7 +951,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T06:20:19.000Z",
     "collectedAt": "2026-12-17T05:37:54.728Z",
-    "heat": 19,
+    "heat": 17,
     "tags": []
   },
   {
@@ -614,8 +963,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-16T05:30:37.000Z",
-    "collectedAt": "2026-12-17T05:37:54.812Z",
-    "heat": 19,
+    "collectedAt": "2026-12-17T12:49:46.349Z",
+    "heat": 16,
     "tags": []
   },
   {
@@ -628,7 +977,20 @@
     "comments": 0,
     "publishedAt": "2026-12-16T04:39:03.000Z",
     "collectedAt": "2026-12-16T15:16:16.495Z",
-    "heat": 19,
+    "heat": 16,
+    "tags": []
+  },
+  {
+    "id": "087d9dbf30f865d0",
+    "channel": "producthunt",
+    "title": "Vocci",
+    "url": "https://www.producthunt.com/products/vocci",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-16T03:22:52.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 16,
     "tags": []
   },
   {
@@ -640,8 +1002,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-16T03:08:23.000Z",
-    "collectedAt": "2026-12-17T05:37:55.664Z",
-    "heat": 25,
+    "collectedAt": "2026-12-17T12:49:47.407Z",
+    "heat": 22,
     "tags": [
       "AI",
       "工具"
@@ -656,8 +1018,8 @@
     "points": 4237,
     "comments": 0,
     "publishedAt": "2026-12-16T02:11:10.305Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 78,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 75,
     "tags": [
       "AI"
     ],
@@ -673,7 +1035,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T02:11:10.305Z",
     "collectedAt": "2026-12-16T02:11:10.305Z",
-    "heat": 69,
+    "heat": 67,
     "tags": [
       "AI"
     ],
@@ -688,8 +1050,8 @@
     "points": 7014,
     "comments": 0,
     "publishedAt": "2026-12-16T02:11:10.305Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 81,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 79,
     "tags": [
       "AI"
     ],
@@ -706,7 +1068,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T02:03:24.000Z",
     "collectedAt": "2026-12-16T02:11:10.696Z",
-    "heat": 24,
+    "heat": 22,
     "tags": [
       "AI",
       "工具"
@@ -723,7 +1085,7 @@
     "comments": 0,
     "publishedAt": "2026-12-16T01:57:39.000Z",
     "collectedAt": "2026-12-16T02:11:10.696Z",
-    "heat": 24,
+    "heat": 22,
     "tags": [
       "AI",
       "工具"
@@ -738,8 +1100,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-16T01:30:35.000Z",
-    "collectedAt": "2026-12-17T05:37:55.664Z",
-    "heat": 21,
+    "collectedAt": "2026-12-17T12:49:47.407Z",
+    "heat": 19,
     "tags": [
       "AI"
     ]
@@ -752,8 +1114,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-16T00:00:00.000Z",
-    "collectedAt": "2026-12-17T05:37:54.817Z",
-    "heat": 20,
+    "collectedAt": "2026-12-17T12:49:46.487Z",
+    "heat": 18,
     "tags": [
       "AI"
     ]
@@ -767,8 +1129,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-15T23:54:07.000Z",
-    "collectedAt": "2026-12-17T05:37:54.812Z",
-    "heat": 20,
+    "collectedAt": "2026-12-17T12:49:46.349Z",
+    "heat": 18,
     "tags": [
       "AI"
     ]
@@ -784,7 +1146,7 @@
     "comments": 1,
     "publishedAt": "2026-12-15T23:20:19.000Z",
     "collectedAt": "2026-12-16T02:11:10.696Z",
-    "heat": 44,
+    "heat": 41,
     "tags": [
       "开源",
       "趣味"
@@ -799,8 +1161,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-15T22:58:14.000Z",
-    "collectedAt": "2026-12-17T05:37:54.812Z",
-    "heat": 23,
+    "collectedAt": "2026-12-17T12:49:46.349Z",
+    "heat": 21,
     "tags": [
       "AI",
       "工具"
@@ -815,8 +1177,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-15T22:50:58.000Z",
-    "collectedAt": "2026-12-17T05:37:54.812Z",
-    "heat": 20,
+    "collectedAt": "2026-12-17T12:49:46.349Z",
+    "heat": 18,
     "tags": [
       "AI"
     ]
@@ -830,8 +1192,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-15T22:27:05.000Z",
-    "collectedAt": "2026-12-17T05:37:54.812Z",
-    "heat": 20,
+    "collectedAt": "2026-12-17T12:49:46.349Z",
+    "heat": 18,
     "tags": [
       "工具"
     ]
@@ -847,7 +1209,7 @@
     "comments": 2,
     "publishedAt": "2026-12-15T21:38:01.000Z",
     "collectedAt": "2026-12-16T02:11:10.696Z",
-    "heat": 51,
+    "heat": 49,
     "tags": [
       "工具"
     ]
@@ -863,7 +1225,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T19:07:21.000Z",
     "collectedAt": "2026-12-16T02:11:10.696Z",
-    "heat": 25,
+    "heat": 23,
     "tags": [
       "AI",
       "工具",
@@ -881,7 +1243,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T18:54:19.000Z",
     "collectedAt": "2026-12-16T02:11:10.696Z",
-    "heat": 22,
+    "heat": 20,
     "tags": [
       "AI",
       "工具"
@@ -897,7 +1259,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T18:02:16.000Z",
     "collectedAt": "2026-12-16T22:59:14.447Z",
-    "heat": 15,
+    "heat": 13,
     "tags": []
   },
   {
@@ -911,7 +1273,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T17:10:06.000Z",
     "collectedAt": "2026-12-16T02:11:10.696Z",
-    "heat": 22,
+    "heat": 20,
     "tags": [
       "AI",
       "趣味"
@@ -928,7 +1290,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T16:53:09.000Z",
     "collectedAt": "2026-12-16T02:11:10.696Z",
-    "heat": 18,
+    "heat": 16,
     "tags": [
       "开源"
     ]
@@ -939,11 +1301,11 @@
     "title": "azakhary/humanoit",
     "url": "https://github.com/azakhary/humanoit",
     "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "points": 901,
+    "points": 1264,
     "comments": 0,
     "publishedAt": "2026-12-15T16:09:30Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 67,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 68,
     "tags": [
       "AI",
       "开源"
@@ -959,8 +1321,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-15T15:58:40.000Z",
-    "collectedAt": "2026-12-17T05:37:54.812Z",
-    "heat": 15,
+    "collectedAt": "2026-12-17T12:49:46.349Z",
+    "heat": 13,
     "tags": []
   },
   {
@@ -974,7 +1336,7 @@
     "comments": 1,
     "publishedAt": "2026-12-15T15:48:13.000Z",
     "collectedAt": "2026-12-16T02:11:10.696Z",
-    "heat": 38,
+    "heat": 36,
     "tags": [
       "工具"
     ]
@@ -990,7 +1352,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T15:20:08.000Z",
     "collectedAt": "2026-12-16T02:11:10.696Z",
-    "heat": 21,
+    "heat": 19,
     "tags": [
       "工具",
       "教程"
@@ -1006,7 +1368,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T15:01:27.000Z",
     "collectedAt": "2026-12-16T22:59:14.447Z",
-    "heat": 14,
+    "heat": 12,
     "tags": []
   },
   {
@@ -1019,7 +1381,20 @@
     "comments": 0,
     "publishedAt": "2026-12-15T14:52:58.000Z",
     "collectedAt": "2026-12-17T05:37:54.728Z",
-    "heat": 14,
+    "heat": 12,
+    "tags": []
+  },
+  {
+    "id": "34ff33f9cdc425a3",
+    "channel": "producthunt",
+    "title": "Ateve",
+    "url": "https://www.producthunt.com/products/ateve",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-15T14:12:03.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 12,
     "tags": []
   },
   {
@@ -1032,7 +1407,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T12:54:34.000Z",
     "collectedAt": "2026-12-16T22:59:14.447Z",
-    "heat": 14,
+    "heat": 12,
     "tags": []
   },
   {
@@ -1040,11 +1415,11 @@
     "channel": "github",
     "title": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-    "points": 1413,
+    "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "points": 1826,
     "comments": 0,
     "publishedAt": "2026-12-15T09:45:49Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 69,
     "tags": [
       "AI",
@@ -1061,8 +1436,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-15T09:03:00.000Z",
-    "collectedAt": "2026-12-17T05:37:55.664Z",
-    "heat": 13,
+    "collectedAt": "2026-12-17T12:49:47.407Z",
+    "heat": 11,
     "tags": []
   },
   {
@@ -1075,7 +1450,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T07:37:45.000Z",
     "collectedAt": "2026-12-17T05:37:55.664Z",
-    "heat": 16,
+    "heat": 14,
     "tags": [
       "工具"
     ]
@@ -1090,7 +1465,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T06:28:36.000Z",
     "collectedAt": "2026-12-16T02:11:10.471Z",
-    "heat": 15,
+    "heat": 14,
     "tags": [
       "AI"
     ]
@@ -1105,7 +1480,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T06:21:12.000Z",
     "collectedAt": "2026-12-17T05:37:54.728Z",
-    "heat": 12,
+    "heat": 11,
     "tags": []
   },
   {
@@ -1118,7 +1493,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T06:15:00.000Z",
     "collectedAt": "2026-12-16T02:11:10.471Z",
-    "heat": 12,
+    "heat": 10,
     "tags": []
   },
   {
@@ -1130,8 +1505,8 @@
     "points": 483,
     "comments": 0,
     "publishedAt": "2026-12-15T04:55:20.721Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 64,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 62,
     "tags": [
       "AI",
       "工具",
@@ -1149,7 +1524,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T04:55:20.721Z",
     "collectedAt": "2026-12-15T04:55:20.721Z",
-    "heat": 69,
+    "heat": 67,
     "tags": [
       "工具",
       "教程"
@@ -1167,7 +1542,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T04:52:54.000Z",
     "collectedAt": "2026-12-15T04:55:21.041Z",
-    "heat": 22,
+    "heat": 20,
     "tags": [
       "AI",
       "工具",
@@ -1184,7 +1559,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T04:33:11.000Z",
     "collectedAt": "2026-12-17T05:37:54.728Z",
-    "heat": 12,
+    "heat": 10,
     "tags": []
   },
   {
@@ -1197,7 +1572,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T03:57:18.000Z",
     "collectedAt": "2026-12-17T05:37:55.664Z",
-    "heat": 12,
+    "heat": 10,
     "tags": []
   },
   {
@@ -1211,7 +1586,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T03:53:50.000Z",
     "collectedAt": "2026-12-15T04:55:21.041Z",
-    "heat": 15,
+    "heat": 13,
     "tags": [
       "工具"
     ]
@@ -1227,7 +1602,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T03:53:49.000Z",
     "collectedAt": "2026-12-15T04:55:21.041Z",
-    "heat": 22,
+    "heat": 20,
     "tags": [
       "AI",
       "变现",
@@ -1245,7 +1620,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T03:52:46.000Z",
     "collectedAt": "2026-12-15T04:55:21.041Z",
-    "heat": 15,
+    "heat": 13,
     "tags": [
       "工具"
     ]
@@ -1261,7 +1636,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T03:45:13.000Z",
     "collectedAt": "2026-12-15T04:55:21.041Z",
-    "heat": 18,
+    "heat": 17,
     "tags": [
       "工具",
       "开源"
@@ -1278,7 +1653,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T03:36:29.000Z",
     "collectedAt": "2026-12-15T04:55:21.041Z",
-    "heat": 18,
+    "heat": 17,
     "tags": [
       "AI",
       "趣味"
@@ -1295,7 +1670,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T03:19:15.000Z",
     "collectedAt": "2026-12-15T04:55:21.041Z",
-    "heat": 15,
+    "heat": 13,
     "tags": [
       "工具"
     ]
@@ -1311,7 +1686,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T03:05:43.000Z",
     "collectedAt": "2026-12-15T04:55:21.041Z",
-    "heat": 21,
+    "heat": 20,
     "tags": [
       "AI",
       "工具",
@@ -1328,7 +1703,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T02:45:02.000Z",
     "collectedAt": "2026-12-16T22:59:15.568Z",
-    "heat": 15,
+    "heat": 13,
     "tags": [
       "工具"
     ]
@@ -1344,7 +1719,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T02:43:47.000Z",
     "collectedAt": "2026-12-15T04:55:21.041Z",
-    "heat": 15,
+    "heat": 13,
     "tags": [
       "工具"
     ]
@@ -1360,7 +1735,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T02:28:07.000Z",
     "collectedAt": "2026-12-15T04:55:21.041Z",
-    "heat": 21,
+    "heat": 20,
     "tags": [
       "AI",
       "变现",
@@ -1377,7 +1752,7 @@
     "comments": 0,
     "publishedAt": "2026-12-15T00:20:30.000Z",
     "collectedAt": "2026-12-16T22:59:15.568Z",
-    "heat": 14,
+    "heat": 13,
     "tags": [
       "工具"
     ]
@@ -1388,11 +1763,11 @@
     "title": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
     "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "points": 20417,
+    "points": 23108,
     "comments": 0,
     "publishedAt": "2026-12-15T00:03:35Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 81,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 79,
     "tags": [
       "AI",
       "工具",
@@ -1408,8 +1783,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-15T00:00:00.000Z",
-    "collectedAt": "2026-12-17T05:37:54.817Z",
-    "heat": 14,
+    "collectedAt": "2026-12-17T12:49:46.487Z",
+    "heat": 13,
     "tags": [
       "AI"
     ]
@@ -1424,7 +1799,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T23:52:55.000Z",
     "collectedAt": "2026-12-16T22:59:14.525Z",
-    "heat": 11,
+    "heat": 9,
     "tags": []
   },
   {
@@ -1437,7 +1812,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T23:01:10.000Z",
     "collectedAt": "2026-12-16T22:59:14.525Z",
-    "heat": 17,
+    "heat": 16,
     "tags": [
       "AI",
       "工具"
@@ -1453,7 +1828,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T22:41:58.000Z",
     "collectedAt": "2026-12-16T15:16:16.519Z",
-    "heat": 10,
+    "heat": 9,
     "tags": []
   },
   {
@@ -1462,10 +1837,10 @@
     "title": "saadkamal/opensky",
     "url": "https://github.com/saadkamal/opensky",
     "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-    "points": 3430,
+    "points": 4154,
     "comments": 0,
     "publishedAt": "2026-12-14T22:23:08Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 72,
     "tags": [
       "AI",
@@ -1483,7 +1858,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T21:20:47.000Z",
     "collectedAt": "2026-12-16T02:11:10.471Z",
-    "heat": 10,
+    "heat": 9,
     "tags": []
   },
   {
@@ -1496,7 +1871,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T21:18:14.000Z",
     "collectedAt": "2026-12-16T02:11:10.471Z",
-    "heat": 10,
+    "heat": 9,
     "tags": []
   },
   {
@@ -1509,7 +1884,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T20:07:35.000Z",
     "collectedAt": "2026-12-16T02:11:10.471Z",
-    "heat": 13,
+    "heat": 12,
     "tags": [
       "AI"
     ]
@@ -1524,7 +1899,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T20:03:40.000Z",
     "collectedAt": "2026-12-16T02:11:10.471Z",
-    "heat": 10,
+    "heat": 9,
     "tags": []
   },
   {
@@ -1537,7 +1912,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T17:48:12.000Z",
     "collectedAt": "2026-12-16T15:16:16.495Z",
-    "heat": 9,
+    "heat": 8,
     "tags": []
   },
   {
@@ -1550,10 +1925,28 @@
     "comments": 0,
     "publishedAt": "2026-12-14T17:13:42.000Z",
     "collectedAt": "2026-12-16T02:11:10.471Z",
-    "heat": 13,
+    "heat": 12,
     "tags": [
       "AI"
     ]
+  },
+  {
+    "id": "fd14e5b0bd5fd067",
+    "channel": "github",
+    "title": "nexu-io/opentv",
+    "url": "https://github.com/nexu-io/opentv",
+    "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+    "points": 830,
+    "comments": 0,
+    "publishedAt": "2026-12-14T16:35:31Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 64,
+    "tags": [
+      "AI",
+      "工具",
+      "开源"
+    ],
+    "author": "TypeScript"
   },
   {
     "id": "51382e33fdf95bda",
@@ -1565,7 +1958,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T16:13:36.000Z",
     "collectedAt": "2026-12-17T05:37:54.728Z",
-    "heat": 13,
+    "heat": 11,
     "tags": [
       "AI"
     ]
@@ -1580,7 +1973,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T15:34:57.000Z",
     "collectedAt": "2026-12-17T05:37:54.728Z",
-    "heat": 9,
+    "heat": 8,
     "tags": []
   },
   {
@@ -1593,7 +1986,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T12:56:57Z",
     "collectedAt": "2026-12-15T04:55:20.721Z",
-    "heat": 58,
+    "heat": 57,
     "tags": [],
     "author": "TypeScript"
   },
@@ -1607,7 +2000,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T12:17:02.000Z",
     "collectedAt": "2026-12-16T02:11:10.471Z",
-    "heat": 9,
+    "heat": 7,
     "tags": []
   },
   {
@@ -1620,7 +2013,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T09:40:50.000Z",
     "collectedAt": "2026-12-16T22:59:15.568Z",
-    "heat": 12,
+    "heat": 10,
     "tags": [
       "工具"
     ]
@@ -1635,7 +2028,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T08:23:57.000Z",
     "collectedAt": "2026-12-17T05:37:54.728Z",
-    "heat": 8,
+    "heat": 7,
     "tags": []
   },
   {
@@ -1648,11 +2041,24 @@
     "comments": 0,
     "publishedAt": "2026-12-14T08:12:46.000Z",
     "collectedAt": "2026-12-16T02:11:11.685Z",
-    "heat": 15,
+    "heat": 14,
     "tags": [
       "工具",
       "趣味"
     ]
+  },
+  {
+    "id": "f37d2367e7b90f48",
+    "channel": "producthunt",
+    "title": "Infino for OpenSearch",
+    "url": "https://www.producthunt.com/products/infino-ai",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-14T06:30:40.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 7,
+    "tags": []
   },
   {
     "id": "f19442a46303bf51",
@@ -1664,8 +2070,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 11,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 10,
     "tags": [
       "AI"
     ]
@@ -1680,8 +2086,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 11,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 10,
     "tags": [
       "出海"
     ]
@@ -1696,8 +2102,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 11,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 10,
     "tags": [
       "工具"
     ]
@@ -1712,8 +2118,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": []
   },
   {
@@ -1726,8 +2132,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": []
   },
   {
@@ -1740,8 +2146,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 11,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 10,
     "tags": [
       "AI"
     ]
@@ -1756,8 +2162,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 11,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 10,
     "tags": [
       "AI"
     ]
@@ -1772,8 +2178,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": []
   },
   {
@@ -1786,8 +2192,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 14,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 13,
     "tags": [
       "工具",
       "趣味"
@@ -1803,8 +2209,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": []
   },
   {
@@ -1817,8 +2223,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 18,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 17,
     "tags": [
       "AI",
       "工具",
@@ -1835,8 +2241,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 11,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 10,
     "tags": [
       "变现"
     ]
@@ -1851,8 +2257,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T06:18:46.938Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 11,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 10,
     "tags": [
       "AI"
     ]
@@ -1868,7 +2274,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T06:15:35.000Z",
     "collectedAt": "2026-12-14T06:18:46.848Z",
-    "heat": 11,
+    "heat": 10,
     "tags": [
       "工具"
     ]
@@ -1884,7 +2290,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T06:10:54.000Z",
     "collectedAt": "2026-12-14T06:18:46.848Z",
-    "heat": 11,
+    "heat": 10,
     "tags": [
       "AI"
     ]
@@ -1900,7 +2306,7 @@
     "comments": 1,
     "publishedAt": "2026-12-14T06:03:58.000Z",
     "collectedAt": "2026-12-14T06:18:46.848Z",
-    "heat": 31,
+    "heat": 30,
     "tags": [
       "趣味"
     ]
@@ -1916,7 +2322,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T05:59:41.000Z",
     "collectedAt": "2026-12-14T06:18:46.848Z",
-    "heat": 14,
+    "heat": 13,
     "tags": [
       "工具",
       "开源"
@@ -1933,7 +2339,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T05:19:49.000Z",
     "collectedAt": "2026-12-14T06:18:46.848Z",
-    "heat": 11,
+    "heat": 10,
     "tags": [
       "趣味"
     ]
@@ -1949,7 +2355,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T05:08:15.000Z",
     "collectedAt": "2026-12-14T06:18:46.848Z",
-    "heat": 11,
+    "heat": 10,
     "tags": [
       "工具"
     ]
@@ -1965,7 +2371,7 @@
     "comments": 1,
     "publishedAt": "2026-12-14T05:04:06.000Z",
     "collectedAt": "2026-12-14T06:18:46.848Z",
-    "heat": 34,
+    "heat": 33,
     "tags": [
       "AI",
       "工具"
@@ -1982,7 +2388,7 @@
     "comments": 24,
     "publishedAt": "2026-12-14T04:51:30.000Z",
     "collectedAt": "2026-12-14T06:18:46.848Z",
-    "heat": 71,
+    "heat": 70,
     "tags": [
       "工具"
     ]
@@ -1998,7 +2404,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T04:30:27.000Z",
     "collectedAt": "2026-12-14T06:18:46.848Z",
-    "heat": 7,
+    "heat": 6,
     "tags": []
   },
   {
@@ -2012,7 +2418,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T04:15:30.000Z",
     "collectedAt": "2026-12-14T06:18:46.848Z",
-    "heat": 14,
+    "heat": 13,
     "tags": [
       "AI",
       "工具"
@@ -2028,7 +2434,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T02:34:25.000Z",
     "collectedAt": "2026-12-15T04:55:20.843Z",
-    "heat": 7,
+    "heat": 6,
     "tags": []
   },
   {
@@ -2041,7 +2447,7 @@
     "comments": 0,
     "publishedAt": "2026-12-14T02:00:14.000Z",
     "collectedAt": "2026-12-16T02:11:11.685Z",
-    "heat": 7,
+    "heat": 6,
     "tags": []
   },
   {
@@ -2052,8 +2458,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-14T00:00:00.000Z",
-    "collectedAt": "2026-12-17T05:37:54.817Z",
-    "heat": 10,
+    "collectedAt": "2026-12-17T12:49:46.487Z",
+    "heat": 9,
     "tags": [
       "AI"
     ]
@@ -2084,7 +2490,7 @@
     "comments": 0,
     "publishedAt": "2026-12-13T23:31:44.000Z",
     "collectedAt": "2026-12-16T02:11:11.685Z",
-    "heat": 10,
+    "heat": 9,
     "tags": [
       "AI"
     ]
@@ -2099,7 +2505,7 @@
     "comments": 0,
     "publishedAt": "2026-12-13T22:16:51.000Z",
     "collectedAt": "2026-12-16T02:11:10.531Z",
-    "heat": 13,
+    "heat": 12,
     "tags": [
       "AI",
       "工具"
@@ -2128,7 +2534,7 @@
     "comments": 0,
     "publishedAt": "2026-12-13T15:52:16.650Z",
     "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 62,
+    "heat": 61,
     "tags": [
       "AI"
     ],
@@ -2143,8 +2549,8 @@
     "points": 7890,
     "comments": 0,
     "publishedAt": "2026-12-13T15:52:16.650Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 69,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 68,
     "tags": [
       "AI"
     ],
@@ -2160,7 +2566,7 @@
     "comments": 0,
     "publishedAt": "2026-12-13T15:25:53.000Z",
     "collectedAt": "2026-12-16T02:11:10.471Z",
-    "heat": 6,
+    "heat": 5,
     "tags": []
   },
   {
@@ -2174,7 +2580,7 @@
     "comments": 2,
     "publishedAt": "2026-12-13T14:22:03.000Z",
     "collectedAt": "2026-12-13T15:52:16.799Z",
-    "heat": 44,
+    "heat": 43,
     "tags": [
       "AI",
       "工具"
@@ -2190,7 +2596,7 @@
     "comments": 0,
     "publishedAt": "2026-12-13T13:59:23.000Z",
     "collectedAt": "2026-12-15T04:55:20.843Z",
-    "heat": 6,
+    "heat": 5,
     "tags": []
   },
   {
@@ -2266,7 +2672,7 @@
     "comments": 0,
     "publishedAt": "2026-12-13T13:00:45.000Z",
     "collectedAt": "2026-12-13T15:52:16.799Z",
-    "heat": 9,
+    "heat": 8,
     "tags": [
       "AI"
     ]
@@ -2299,7 +2705,7 @@
     "comments": 0,
     "publishedAt": "2026-12-13T12:27:42.000Z",
     "collectedAt": "2026-12-13T15:52:16.799Z",
-    "heat": 12,
+    "heat": 11,
     "tags": [
       "AI",
       "开源"
@@ -2343,10 +2749,10 @@
     "title": "cayden970207/nb3-pixel-character-craft",
     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
     "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-    "points": 974,
+    "points": 1019,
     "comments": 0,
     "publishedAt": "2026-12-13T03:00:55Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 61,
     "tags": [
       "AI",
@@ -2378,8 +2784,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "工具"
     ]
@@ -2394,7 +2800,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 11,
     "tags": [
       "工具",
@@ -2411,8 +2817,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "AI"
     ]
@@ -2427,8 +2833,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "工具"
     ]
@@ -2443,7 +2849,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 11,
     "tags": [
       "AI",
@@ -2460,8 +2866,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "工具"
     ]
@@ -2476,7 +2882,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 11,
     "tags": [
       "AI",
@@ -2493,7 +2899,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 4,
     "tags": []
   },
@@ -2507,7 +2913,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 11,
     "tags": [
       "AI",
@@ -2524,8 +2930,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "AI"
     ]
@@ -2540,7 +2946,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 4,
     "tags": []
   },
@@ -2554,8 +2960,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "AI"
     ]
@@ -2570,8 +2976,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "工具"
     ]
@@ -2586,8 +2992,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "工具"
     ]
@@ -2602,8 +3008,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "工具"
     ]
@@ -2618,7 +3024,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 11,
     "tags": [
       "AI",
@@ -2635,8 +3041,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "AI"
     ]
@@ -2651,8 +3057,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "工具"
     ]
@@ -2667,8 +3073,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "AI"
     ]
@@ -2683,7 +3089,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 11,
     "tags": [
       "工具",
@@ -2700,7 +3106,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 4,
     "tags": []
   },
@@ -2714,7 +3120,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 4,
     "tags": []
   },
@@ -2728,7 +3134,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 11,
     "tags": [
       "工具",
@@ -2745,8 +3151,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "AI"
     ]
@@ -2761,7 +3167,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 14,
     "tags": [
       "AI",
@@ -2779,8 +3185,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.902Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 8,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 7,
     "tags": [
       "趣味"
     ]
@@ -2794,8 +3200,8 @@
     "points": 6499,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.450Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 71,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 70,
     "tags": [
       "AI",
       "工具"
@@ -2829,8 +3235,8 @@
     "points": 3507,
     "comments": 0,
     "publishedAt": "2026-12-13T01:56:35.450Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 70,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 69,
     "tags": [
       "AI",
       "工具",
@@ -2865,7 +3271,7 @@
     "comments": 0,
     "publishedAt": "2026-12-12T23:54:53.000Z",
     "collectedAt": "2026-12-15T04:55:20.887Z",
-    "heat": 8,
+    "heat": 7,
     "tags": [
       "工具"
     ]
@@ -2880,7 +3286,7 @@
     "comments": 0,
     "publishedAt": "2026-12-12T23:35:39.000Z",
     "collectedAt": "2026-12-15T04:55:20.887Z",
-    "heat": 8,
+    "heat": 7,
     "tags": [
       "工具"
     ]
@@ -2896,7 +3302,7 @@
     "comments": 1,
     "publishedAt": "2026-12-12T20:30:39.000Z",
     "collectedAt": "2026-12-13T01:56:35.619Z",
-    "heat": 24,
+    "heat": 23,
     "tags": []
   },
   {
@@ -2909,7 +3315,7 @@
     "comments": 0,
     "publishedAt": "2026-12-12T20:06:03.000Z",
     "collectedAt": "2026-12-17T05:37:54.728Z",
-    "heat": 4,
+    "heat": 3,
     "tags": []
   },
   {
@@ -2953,7 +3359,7 @@
     "comments": 0,
     "publishedAt": "2026-12-12T18:08:33.000Z",
     "collectedAt": "2026-12-15T04:55:20.843Z",
-    "heat": 4,
+    "heat": 3,
     "tags": []
   },
   {
@@ -2962,11 +3368,11 @@
     "title": "lovisdotio/cloud-lab",
     "url": "https://github.com/lovisdotio/cloud-lab",
     "summary": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-    "points": 839,
+    "points": 852,
     "comments": 0,
     "publishedAt": "2026-12-12T17:49:42Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 53,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 52,
     "tags": [
       "AI"
     ],
@@ -2981,8 +3387,8 @@
     "points": 834,
     "comments": 0,
     "publishedAt": "2026-12-12T16:47:27Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 53,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 52,
     "tags": [
       "工具"
     ]
@@ -3026,11 +3432,11 @@
     "channel": "huggingface",
     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "summary": "44,508 下载 · 3,334 喜欢 · image-text-to-text",
-    "points": 3334,
+    "summary": "44,508 下载 · 3,434 喜欢 · image-text-to-text",
+    "points": 3434,
     "comments": 0,
     "publishedAt": "2026-12-12T15:40:56.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 65,
     "tags": [
       "AI"
@@ -3046,7 +3452,7 @@
     "comments": 0,
     "publishedAt": "2026-12-12T15:38:24.000Z",
     "collectedAt": "2026-12-15T04:55:20.843Z",
-    "heat": 4,
+    "heat": 3,
     "tags": []
   },
   {
@@ -3077,7 +3483,7 @@
     "comments": 0,
     "publishedAt": "2026-12-12T14:39:34.000Z",
     "collectedAt": "2026-12-13T01:56:35.619Z",
-    "heat": 14,
+    "heat": 13,
     "tags": [
       "AI",
       "工具",
@@ -3108,7 +3514,7 @@
     "comments": 5,
     "publishedAt": "2026-12-12T13:04:28.000Z",
     "collectedAt": "2026-12-13T01:56:35.619Z",
-    "heat": 62,
+    "heat": 61,
     "tags": [
       "AI",
       "工具"
@@ -3125,7 +3531,7 @@
     "comments": 0,
     "publishedAt": "2026-12-12T12:42:17.000Z",
     "collectedAt": "2026-12-13T01:56:35.619Z",
-    "heat": 7,
+    "heat": 6,
     "tags": [
       "变现"
     ]
@@ -3171,10 +3577,10 @@
     "title": "Exploit-Garbage/Plumb",
     "url": "https://github.com/Exploit-Garbage/Plumb",
     "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-    "points": 776,
+    "points": 791,
     "comments": 0,
     "publishedAt": "2026-12-12T12:06:44Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 55,
     "tags": [
       "AI",
@@ -3188,10 +3594,10 @@
     "title": "huami1314/Facet",
     "url": "https://github.com/huami1314/Facet",
     "summary": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-    "points": 1187,
+    "points": 1225,
     "comments": 0,
     "publishedAt": "2026-12-12T11:38:12Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 51,
     "tags": [],
     "author": "Swift"
@@ -3219,7 +3625,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-12T09:21:46.564Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 3,
     "tags": []
   },
@@ -3233,7 +3639,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-12T09:21:46.564Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 10,
     "tags": [
       "工具",
@@ -3250,8 +3656,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-12T09:21:46.564Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 7,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 6,
     "tags": [
       "工具"
     ]
@@ -3266,7 +3672,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-12T09:21:46.564Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 3,
     "tags": []
   },
@@ -3280,7 +3686,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-12T09:21:46.564Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
+    "collectedAt": "2026-12-17T12:49:46.596Z",
     "heat": 10,
     "tags": [
       "AI",
@@ -3297,8 +3703,8 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-12T09:21:46.564Z",
-    "collectedAt": "2026-12-17T05:37:54.848Z",
-    "heat": 7,
+    "collectedAt": "2026-12-17T12:49:46.596Z",
+    "heat": 6,
     "tags": [
       "开源"
     ]
@@ -3416,10 +3822,10 @@
     "title": "zhenbai123/GPT-code-video-skills",
     "url": "https://github.com/zhenbai123/GPT-code-video-skills",
     "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-    "points": 1031,
+    "points": 1062,
     "comments": 0,
     "publishedAt": "2026-12-12T08:03:30Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 57,
     "tags": [
       "AI",
@@ -3438,7 +3844,7 @@
     "comments": 1,
     "publishedAt": "2026-12-12T07:57:17.000Z",
     "collectedAt": "2026-12-12T09:21:46.668Z",
-    "heat": 27,
+    "heat": 26,
     "tags": [
       "开源"
     ]
@@ -3527,7 +3933,7 @@
     "comments": 0,
     "publishedAt": "2026-12-12T06:40:34.000Z",
     "collectedAt": "2026-12-15T04:55:22.319Z",
-    "heat": 10,
+    "heat": 9,
     "tags": [
       "AI",
       "出海"
@@ -3569,10 +3975,10 @@
     "title": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
     "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-    "points": 857,
+    "points": 878,
     "comments": 0,
     "publishedAt": "2026-12-12T03:51:51Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 55,
     "tags": [
       "AI",
@@ -3591,7 +3997,7 @@
     "comments": 0,
     "publishedAt": "2026-12-12T03:33:40.000Z",
     "collectedAt": "2026-12-12T09:21:46.668Z",
-    "heat": 3,
+    "heat": 2,
     "tags": []
   },
   {
@@ -3600,10 +4006,10 @@
     "title": "anomalyco/blood",
     "url": "https://github.com/anomalyco/blood",
     "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "points": 2281,
+    "points": 2314,
     "comments": 0,
     "publishedAt": "2026-12-12T01:26:58Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 58,
     "tags": [
       "开源"
@@ -3631,11 +4037,11 @@
     "title": "ShintoKosei/Opusetta",
     "url": "https://github.com/ShintoKosei/Opusetta",
     "summary": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-    "points": 1037,
+    "points": 1049,
     "comments": 0,
     "publishedAt": "2026-12-11T22:53:47Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 50,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 49,
     "tags": [],
     "author": "Kotlin"
   },
@@ -3664,7 +4070,7 @@
     "comments": 0,
     "publishedAt": "2026-12-11T22:23:47.000Z",
     "collectedAt": "2026-12-14T06:18:46.673Z",
-    "heat": 3,
+    "heat": 2,
     "tags": []
   },
   {
@@ -3673,11 +4079,11 @@
     "title": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
     "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-    "points": 1154,
+    "points": 1156,
     "comments": 0,
     "publishedAt": "2026-12-11T21:31:11Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 54,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 53,
     "tags": [
       "AI"
     ],
@@ -3704,10 +4110,10 @@
     "channel": "github",
     "title": "lostfnm/hotd0g",
     "url": "https://github.com/lostfnm/hotd0g",
-    "points": 2125,
+    "points": 2253,
     "comments": 0,
     "publishedAt": "2026-12-11T20:58:48Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 54,
     "tags": [],
     "author": "Objective-C"
@@ -3717,10 +4123,10 @@
     "channel": "github",
     "title": "SamG-Coder/ProcThreeTree",
     "url": "https://github.com/SamG-Coder/ProcThreeTree",
-    "points": 848,
+    "points": 860,
     "comments": 0,
     "publishedAt": "2026-12-11T20:35:36Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 48,
     "tags": [],
     "author": "JavaScript"
@@ -3748,7 +4154,7 @@
     "comments": 0,
     "publishedAt": "2026-12-11T17:57:30.085Z",
     "collectedAt": "2026-12-14T06:18:46.547Z",
-    "heat": 59,
+    "heat": 58,
     "tags": [
       "AI",
       "工具"
@@ -3797,7 +4203,7 @@
     "comments": 0,
     "publishedAt": "2026-12-11T17:31:59.000Z",
     "collectedAt": "2026-12-11T17:57:30.303Z",
-    "heat": 6,
+    "heat": 5,
     "tags": [
       "AI"
     ]
@@ -3849,11 +4255,11 @@
     "title": "petergpt/cpp-3d-styles",
     "url": "https://github.com/petergpt/cpp-3d-styles",
     "summary": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "points": 2126,
+    "points": 2162,
     "comments": 0,
     "publishedAt": "2026-12-11T16:31:45Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
-    "heat": 58,
+    "collectedAt": "2026-12-17T12:49:46.177Z",
+    "heat": 57,
     "tags": [
       "AI"
     ],
@@ -3896,7 +4302,7 @@
     "comments": 0,
     "publishedAt": "2026-12-11T15:22:01.000Z",
     "collectedAt": "2026-12-11T17:57:30.303Z",
-    "heat": 6,
+    "heat": 5,
     "tags": [
       "趣味"
     ]
@@ -3961,7 +4367,7 @@
     "comments": 0,
     "publishedAt": "2026-12-11T14:12:50.000Z",
     "collectedAt": "2026-12-11T17:57:30.303Z",
-    "heat": 6,
+    "heat": 5,
     "tags": [
       "AI"
     ]
@@ -3976,7 +4382,7 @@
     "comments": 0,
     "publishedAt": "2026-12-11T13:47:06.000Z",
     "collectedAt": "2026-12-15T04:55:20.843Z",
-    "heat": 6,
+    "heat": 5,
     "tags": [
       "工具"
     ]
@@ -4090,11 +4496,11 @@
     "channel": "huggingface",
     "title": "ACE-Music/ACE-Music-V1-Flash",
     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "summary": "7,849 下载 · 999 喜欢 · text-to-audio",
-    "points": 999,
+    "summary": "7,849 下载 · 1,034 喜欢 · text-to-audio",
+    "points": 1034,
     "comments": 0,
     "publishedAt": "2026-12-11T04:24:00.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 52,
     "tags": []
   },
@@ -4104,10 +4510,10 @@
     "title": "ACE-Music/ACE-Music-V1-Flash",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "points": 3334,
+    "points": 3682,
     "comments": 0,
     "publishedAt": "2026-12-11T04:21:45Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 60,
     "tags": [
       "AI"
@@ -4197,7 +4603,7 @@
     "points": 7756,
     "comments": 0,
     "publishedAt": "2026-12-11T01:24:17.236Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 65,
     "tags": [
       "AI"
@@ -4229,7 +4635,7 @@
     "points": 5035,
     "comments": 0,
     "publishedAt": "2026-12-11T01:24:17.236Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 66,
     "tags": [
       "AI",
@@ -4262,7 +4668,7 @@
     "comments": 0,
     "publishedAt": "2026-12-11T00:43:14.000Z",
     "collectedAt": "2026-12-14T06:18:47.886Z",
-    "heat": 2,
+    "heat": 1,
     "tags": []
   },
   {
@@ -4293,7 +4699,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-11T00:03:47Z",
-    "collectedAt": "2026-12-17T05:37:55.008Z",
+    "collectedAt": "2026-12-17T12:49:46.515Z",
     "heat": 8,
     "tags": [
       "工具",
@@ -4325,7 +4731,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "collectedAt": "2026-12-17T05:37:54.817Z",
+    "collectedAt": "2026-12-17T12:49:46.487Z",
     "heat": 5,
     "tags": [
       "AI"
@@ -4356,7 +4762,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T23:17:18.000Z",
     "collectedAt": "2026-12-14T06:18:46.744Z",
-    "heat": 2,
+    "heat": 1,
     "tags": []
   },
   {
@@ -4369,7 +4775,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T22:18:51.000Z",
     "collectedAt": "2026-12-17T05:37:54.728Z",
-    "heat": 2,
+    "heat": 1,
     "tags": []
   },
   {
@@ -4399,7 +4805,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T21:27:19.000Z",
     "collectedAt": "2026-12-15T04:55:20.843Z",
-    "heat": 2,
+    "heat": 1,
     "tags": []
   },
   {
@@ -4427,7 +4833,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T20:57:19.000Z",
     "collectedAt": "2026-12-15T04:55:20.843Z",
-    "heat": 2,
+    "heat": 1,
     "tags": []
   },
   {
@@ -4440,7 +4846,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T20:38:42.000Z",
     "collectedAt": "2026-12-15T04:55:20.843Z",
-    "heat": 2,
+    "heat": 1,
     "tags": []
   },
   {
@@ -4468,7 +4874,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T20:23:41.000Z",
     "collectedAt": "2026-12-11T17:57:30.238Z",
-    "heat": 2,
+    "heat": 1,
     "tags": []
   },
   {
@@ -4510,6 +4916,21 @@
     "heat": 53,
     "tags": [],
     "author": "TypeScript"
+  },
+  {
+    "id": "63996603403d397f",
+    "channel": "producthunt",
+    "title": "Security Testing for Replit, Claude Code",
+    "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-10T17:02:46.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 5,
+    "tags": [
+      "AI"
+    ]
   },
   {
     "id": "daf5b7e0442cb759",
@@ -4613,11 +5034,11 @@
     "channel": "huggingface",
     "title": "SteelmanLabs/Dexter-1-0.8B",
     "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-    "summary": "2,962 下载 · 574 喜欢 · robotics",
-    "points": 574,
+    "summary": "2,962 下载 · 586 喜欢 · robotics",
+    "points": 586,
     "comments": 0,
     "publishedAt": "2026-12-10T13:37:26.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 47,
     "tags": []
   },
@@ -4753,7 +5174,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T07:35:15.000Z",
     "collectedAt": "2026-12-13T15:52:16.772Z",
-    "heat": 5,
+    "heat": 4,
     "tags": [
       "AI"
     ]
@@ -4803,7 +5224,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T06:44:19.000Z",
     "collectedAt": "2026-12-10T07:32:13.028Z",
-    "heat": 5,
+    "heat": 4,
     "tags": [
       "工具"
     ]
@@ -4887,6 +5308,19 @@
     ]
   },
   {
+    "id": "4065662586d2f30a",
+    "channel": "producthunt",
+    "title": "Plumbline",
+    "url": "https://www.producthunt.com/products/plumbline",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-10T05:29:49.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 1,
+    "tags": []
+  },
+  {
     "id": "57017ddaa44c19ba",
     "channel": "v2ex",
     "title": "RedPot Zero v0.4.0：纯 Rust 异地组网与智能分流",
@@ -4930,7 +5364,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T03:32:51.000Z",
     "collectedAt": "2026-12-13T15:52:19.065Z",
-    "heat": 5,
+    "heat": 4,
     "tags": [
       "教程"
     ]
@@ -4946,7 +5380,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T03:13:46.000Z",
     "collectedAt": "2026-12-10T07:32:13.028Z",
-    "heat": 5,
+    "heat": 4,
     "tags": [
       "AI"
     ]
@@ -4990,7 +5424,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T02:41:47.000Z",
     "collectedAt": "2026-12-11T01:24:17.376Z",
-    "heat": 5,
+    "heat": 4,
     "tags": [
       "工具"
     ]
@@ -5018,7 +5452,7 @@
     "comments": 0,
     "publishedAt": "2026-12-10T02:28:01.000Z",
     "collectedAt": "2026-12-16T22:59:14.447Z",
-    "heat": 5,
+    "heat": 4,
     "tags": [
       "AI"
     ]
@@ -5168,11 +5602,11 @@
     "channel": "huggingface",
     "title": "thinkingmachines/Inkling-2-Mini-Base",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-    "summary": "7,124 下载 · 506 喜欢 · image-text-to-text",
-    "points": 506,
+    "summary": "7,124 下载 · 510 喜欢 · image-text-to-text",
+    "points": 510,
     "comments": 0,
     "publishedAt": "2026-12-09T21:59:57.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 46,
     "tags": []
   },
@@ -5723,7 +6157,7 @@
     "comments": 0,
     "publishedAt": "2026-12-09T03:35:24.000Z",
     "collectedAt": "2026-12-09T03:38:11.839Z",
-    "heat": 8,
+    "heat": 7,
     "tags": [
       "AI",
       "开源"
@@ -5772,7 +6206,7 @@
     "comments": 0,
     "publishedAt": "2026-12-09T03:17:14.000Z",
     "collectedAt": "2026-12-09T03:38:11.839Z",
-    "heat": 8,
+    "heat": 7,
     "tags": [
       "AI",
       "趣味"
@@ -5831,7 +6265,7 @@
     "comments": 1,
     "publishedAt": "2026-12-09T02:53:16.000Z",
     "collectedAt": "2026-12-09T03:38:11.839Z",
-    "heat": 28,
+    "heat": 27,
     "tags": [
       "工具",
       "开源"
@@ -5848,7 +6282,7 @@
     "comments": 8,
     "publishedAt": "2026-12-09T02:47:41.000Z",
     "collectedAt": "2026-12-09T03:38:11.839Z",
-    "heat": 68,
+    "heat": 67,
     "tags": [
       "AI",
       "工具"
@@ -5910,7 +6344,7 @@
     "comments": 0,
     "publishedAt": "2026-12-09T02:39:20.000Z",
     "collectedAt": "2026-12-09T03:38:11.839Z",
-    "heat": 8,
+    "heat": 7,
     "tags": [
       "AI",
       "工具"
@@ -6004,11 +6438,11 @@
     "channel": "huggingface",
     "title": "Cloudflare/clef-2",
     "url": "https://huggingface.co/Cloudflare/clef-2",
-    "summary": "2,855 下载 · 479 喜欢 · image-text-to-text",
-    "points": 479,
+    "summary": "2,855 下载 · 486 喜欢 · image-text-to-text",
+    "points": 486,
     "comments": 0,
     "publishedAt": "2026-12-08T22:06:42.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 45,
     "tags": []
   },
@@ -6105,7 +6539,7 @@
     "points": 6972,
     "comments": 0,
     "publishedAt": "2026-12-08T18:05:01.225Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 67,
     "tags": [
       "工具",
@@ -6628,7 +7062,7 @@
     "comments": 2,
     "publishedAt": "2026-12-08T03:34:04.000Z",
     "collectedAt": "2026-12-08T04:55:47.457Z",
-    "heat": 36,
+    "heat": 35,
     "tags": [
       "AI"
     ]
@@ -6747,11 +7181,11 @@
     "channel": "huggingface",
     "title": "Nanbeige/Nanbeige4.3-3B",
     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "summary": "16,770 下载 · 1,662 喜欢 · text-generation",
-    "points": 1662,
+    "summary": "16,770 下载 · 1,667 喜欢 · text-generation",
+    "points": 1667,
     "comments": 0,
     "publishedAt": "2026-12-08T01:40:01.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 54,
     "tags": []
   },
@@ -6997,11 +7431,11 @@
     "channel": "huggingface",
     "title": "ukisai/Swift-Qwen4-35B-A3B",
     "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-    "summary": "4,901 下载 · 635 喜欢 · image-text-to-text",
-    "points": 635,
+    "summary": "4,901 下载 · 639 喜欢 · image-text-to-text",
+    "points": 639,
     "comments": 0,
     "publishedAt": "2026-12-07T18:55:29.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 50,
     "tags": [
       "AI"
@@ -7092,12 +7526,12 @@
     "channel": "huggingface",
     "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "summary": "409,761 下载 · 1,156 喜欢 · image-to-image",
-    "points": 1156,
+    "summary": "409,761 下载 · 1,172 喜欢 · image-to-image",
+    "points": 1172,
     "comments": 0,
     "publishedAt": "2026-12-07T17:02:52.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
-    "heat": 54,
+    "collectedAt": "2026-12-17T12:49:46.384Z",
+    "heat": 55,
     "tags": [
       "AI"
     ]
@@ -7129,6 +7563,19 @@
     "tags": [
       "AI"
     ]
+  },
+  {
+    "id": "8c5b2cfee48db54a",
+    "channel": "producthunt",
+    "title": "LayerPx",
+    "url": "https://www.producthunt.com/products/layer-4",
+    "summary": "Discussion | Link",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-07T15:37:19.000Z",
+    "collectedAt": "2026-12-17T12:49:46.322Z",
+    "heat": 1,
+    "tags": []
   },
   {
     "id": "cc04f130bad0fff6",
@@ -7167,7 +7614,7 @@
     "points": 2714,
     "comments": 0,
     "publishedAt": "2026-12-07T15:00:21.142Z",
-    "collectedAt": "2026-12-17T05:37:54.628Z",
+    "collectedAt": "2026-12-17T12:49:46.177Z",
     "heat": 54,
     "tags": [],
     "author": "C++"
@@ -7456,7 +7903,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-07T07:31:51Z",
-    "collectedAt": "2026-12-17T05:37:55.008Z",
+    "collectedAt": "2026-12-17T12:49:46.515Z",
     "heat": 7,
     "tags": [
       "工具",
@@ -8628,12 +9075,12 @@
     "channel": "huggingface",
     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "summary": "5,044,120 下载 · 2,382 喜欢 · image-text-to-text",
-    "points": 2382,
+    "summary": "5,044,120 下载 · 2,405 喜欢 · image-text-to-text",
+    "points": 2405,
     "comments": 0,
     "publishedAt": "2026-12-05T18:27:15.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
-    "heat": 59,
+    "collectedAt": "2026-12-17T12:49:46.384Z",
+    "heat": 60,
     "tags": [
       "AI"
     ]
@@ -9093,7 +9540,7 @@
     "comments": 0,
     "publishedAt": "2026-12-05T01:20:04.000Z",
     "collectedAt": "2026-12-05T02:22:45.669Z",
-    "heat": 4,
+    "heat": 3,
     "tags": [
       "趣味"
     ]
@@ -9180,7 +9627,7 @@
     "comments": 0,
     "publishedAt": "2026-12-04T23:34:10.000Z",
     "collectedAt": "2026-12-07T15:00:21.443Z",
-    "heat": 4,
+    "heat": 3,
     "tags": [
       "工具"
     ]
@@ -10043,11 +10490,11 @@
     "channel": "huggingface",
     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "summary": "13,017,502 下载 · 4,069 喜欢 · image-text-to-text",
-    "points": 4069,
+    "summary": "13,017,502 下载 · 4,120 喜欢 · image-text-to-text",
+    "points": 4120,
     "comments": 0,
     "publishedAt": "2026-12-04T06:23:33.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 63,
     "tags": [
       "AI"
@@ -10119,7 +10566,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-04T01:54:44Z",
-    "collectedAt": "2026-12-17T05:37:55.008Z",
+    "collectedAt": "2026-12-17T12:49:46.515Z",
     "heat": 7,
     "tags": [
       "工具",
@@ -10195,7 +10642,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-12-04T00:15:07Z",
-    "collectedAt": "2026-12-17T05:37:55.008Z",
+    "collectedAt": "2026-12-17T12:49:46.515Z",
     "heat": 7,
     "tags": [
       "工具",
@@ -10859,11 +11306,11 @@
     "channel": "huggingface",
     "title": "unsloth/Qwen4-35B-A3B-GGUF",
     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "summary": "33,426,285 下载 · 4,161 喜欢 · image-text-to-text",
-    "points": 4161,
+    "summary": "33,426,285 下载 · 4,184 喜欢 · image-text-to-text",
+    "points": 4184,
     "comments": 0,
     "publishedAt": "2026-12-03T04:11:31.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 63,
     "tags": [
       "AI"
@@ -10915,11 +11362,11 @@
     "channel": "huggingface",
     "title": "Qwen/Qwen4-35B-A3B",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "summary": "355,962 下载 · 10,214 喜欢 · image-text-to-text",
-    "points": 10214,
+    "summary": "355,962 下载 · 10,287 喜欢 · image-text-to-text",
+    "points": 10287,
     "comments": 0,
     "publishedAt": "2026-12-03T02:45:46.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 63,
     "tags": [
       "AI"
@@ -11765,11 +12212,11 @@
     "channel": "huggingface",
     "title": "ideogram-ai/Ideogram-4.6-dev",
     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "summary": "8,624 下载 · 1,317 喜欢 · image-to-image",
-    "points": 1317,
+    "summary": "8,624 下载 · 1,325 喜欢 · image-to-image",
+    "points": 1325,
     "comments": 0,
     "publishedAt": "2026-12-01T19:10:20.000Z",
-    "collectedAt": "2026-12-17T05:37:54.782Z",
+    "collectedAt": "2026-12-17T12:49:46.384Z",
     "heat": 55,
     "tags": [
       "AI"
@@ -15288,7 +15735,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-11-27T01:53:47Z",
-    "collectedAt": "2026-12-17T05:37:55.008Z",
+    "collectedAt": "2026-12-17T12:49:46.515Z",
     "heat": 7,
     "tags": [
       "工具",
@@ -15381,7 +15828,7 @@
     "points": 0,
     "comments": 0,
     "publishedAt": "2026-11-27T00:17:01Z",
-    "collectedAt": "2026-12-17T05:37:55.008Z",
+    "collectedAt": "2026-12-17T12:49:46.515Z",
     "heat": 7,
     "tags": [
       "工具",
@@ -29600,448 +30047,5 @@
       "AI",
       "趣味"
     ]
-  },
-  {
-    "id": "8d58af44570b93df",
-    "channel": "reddit",
-    "title": "[DEV] Money Management - Offline Budget App",
-    "url": "https://www.reddit.com/r/SideProject/comments/1xv1wxg/dev_money_management_offline_budget_app/",
-    "summary": "Hi everyone! I wanted to share Money Management - Budget, a personal finance and expense tracker app designed to keep budgeting simple, private, and accessible worldwide. Why I bui…",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T07:51:33.000Z",
-    "collectedAt": "2026-11-13T09:24:42.439Z",
-    "heat": 3,
-    "tags": [
-      "工具"
-    ]
-  },
-  {
-    "id": "0ef4467a0e06b9de",
-    "channel": "producthunt",
-    "title": "PartGenie 2.0",
-    "url": "https://www.producthunt.com/products/partgenie",
-    "summary": "Discussion | Link",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T07:27:08.000Z",
-    "collectedAt": "2026-11-26T00:10:02.365Z",
-    "heat": 1,
-    "tags": []
-  },
-  {
-    "id": "44a3c0b7a91f639a",
-    "channel": "github",
-    "title": "quer3q/kraken-mount",
-    "url": "https://github.com/quer3q/kraken-mount",
-    "summary": "Minimalist PS5 game mounter supporting PKG, folder dumps, zstd and lz4",
-    "points": 532,
-    "comments": 0,
-    "publishedAt": "2026-11-13T07:25:37Z",
-    "collectedAt": "2026-11-19T10:09:26.444Z",
-    "heat": 46,
-    "tags": [
-      "趣味"
-    ],
-    "author": "Rust"
-  },
-  {
-    "id": "d0ae9b807b5e7f62",
-    "channel": "reddit",
-    "title": "I've just redesign my personal website",
-    "url": "https://www.reddit.com/r/SideProject/comments/1xv1hou/ive_just_redesign_my_personal_website/",
-    "summary": "I'm mainly a software engineer, was a UX/UI designer and know about animation, so I combined all of my skills and redesign my portfolio. I hope you like it. About the design, since…",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T07:24:25.000Z",
-    "collectedAt": "2026-11-13T23:27:46.447Z",
-    "heat": 3,
-    "tags": [
-      "AI"
-    ]
-  },
-  {
-    "id": "3d1c77a074e7c8cd",
-    "channel": "sspai",
-    "title": "研究生如何用 AI 辅助完成一篇综述：我的科研写作工具与实践经验",
-    "url": "https://sspai.com/post/118153",
-    "summary": "AI 改变的不是科研写作本身，而是我们完成科研写作时的工作方式。查看全文",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T07:00:00.000Z",
-    "collectedAt": "2026-11-17T04:25:08.043Z",
-    "heat": 7,
-    "tags": [
-      "AI",
-      "工具"
-    ]
-  },
-  {
-    "id": "d1f8b3863ee02f49",
-    "channel": "producthunt",
-    "title": "StockRip",
-    "url": "https://www.producthunt.com/products/stockrip",
-    "summary": "Discussion | Link",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T06:46:57.000Z",
-    "collectedAt": "2026-11-13T23:27:45.877Z",
-    "heat": 1,
-    "tags": []
-  },
-  {
-    "id": "b5aa4d572a852f6e",
-    "channel": "reddit",
-    "title": "I built a private Android expense tracker that works without an account",
-    "url": "https://www.reddit.com/r/SideProject/comments/1xv0ruw/i_built_a_private_android_expense_tracker_that/",
-    "summary": "I got tired of budget apps that want an account before I can type in a single expense, so I built my own. TriGets is an Android app for income, expenses, budgets, cards and recurri…",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T06:40:57.000Z",
-    "collectedAt": "2026-11-13T09:24:42.439Z",
-    "heat": 7,
-    "tags": [
-      "工具",
-      "变现"
-    ]
-  },
-  {
-    "id": "2c9ef3b4059a5f6d",
-    "channel": "reddit",
-    "title": "Users for new app",
-    "url": "https://www.reddit.com/r/SideProject/comments/1xv0ece/users_for_new_app/",
-    "summary": "Hey everyone! I just launched an app, and I’m trying to figure out where to find my first users and get honest feedback. For those of you who’ve launched an app, where did your fir…",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T06:18:18.000Z",
-    "collectedAt": "2026-11-13T09:24:42.439Z",
-    "heat": 3,
-    "tags": [
-      "工具"
-    ]
-  },
-  {
-    "id": "f3f33b999069f421",
-    "channel": "producthunt",
-    "title": "Blender 5.3",
-    "url": "https://www.producthunt.com/products/blender",
-    "summary": "Discussion | Link",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T05:32:19.000Z",
-    "collectedAt": "2026-11-15T06:10:04.320Z",
-    "heat": 1,
-    "tags": []
-  },
-  {
-    "id": "3e9c663000a37971",
-    "channel": "reddit",
-    "title": "Built a tool that turns one sentence into a week of social posts.",
-    "url": "https://www.reddit.com/r/SideProject/comments/1xuy63n/built_a_tool_that_turns_one_sentence_into_a_week/",
-    "summary": "Hey everyone, I'm Ravi, one of the founders of Confe. We kept losing hours every week writing captions, sending \"can you approve this?\" messages, and copy-pasting the same post int…",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T04:15:51.000Z",
-    "collectedAt": "2026-11-13T09:24:42.439Z",
-    "heat": 3,
-    "tags": [
-      "工具"
-    ]
-  },
-  {
-    "id": "a082a0c065f82622",
-    "channel": "github",
-    "title": "faizfahmi77/ScanDot",
-    "url": "https://github.com/faizfahmi77/ScanDot",
-    "summary": "Experimental Android 3D scanning and point-cloud viewer",
-    "points": 545,
-    "comments": 0,
-    "publishedAt": "2026-11-13T04:07:57Z",
-    "collectedAt": "2026-11-19T00:13:08.800Z",
-    "heat": 46,
-    "tags": [
-      "AI"
-    ],
-    "author": "Kotlin"
-  },
-  {
-    "id": "b4443755823d1110",
-    "channel": "github",
-    "title": "faizwashere/ScanDot",
-    "url": "https://github.com/faizwashere/ScanDot",
-    "summary": "Experimental Android 3D scanning and point-cloud viewer",
-    "points": 545,
-    "comments": 0,
-    "publishedAt": "2026-11-13T04:07:57Z",
-    "collectedAt": "2026-11-19T10:09:26.444Z",
-    "heat": 46,
-    "tags": [
-      "AI"
-    ],
-    "author": "Kotlin"
-  },
-  {
-    "id": "e7316b1ecce0122a",
-    "channel": "reddit",
-    "title": "I made an engine simulator for phones",
-    "url": "https://www.reddit.com/r/SideProject/comments/1xuxgvq/i_made_an_engine_simulator_for_phones/",
-    "summary": "Took the F1 V10 for an imaginary lap of the Nürburgring. ----- Edit: Thanks for all the interest! Here are the download links if you'd like to try - iOS App Store - Android PlaySto…",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T03:39:32.000Z",
-    "collectedAt": "2026-11-14T06:04:11.641Z",
-    "heat": 3,
-    "tags": [
-      "工具"
-    ]
-  },
-  {
-    "id": "929393cb626ab4d7",
-    "channel": "sspai",
-    "title": "在快 AI 时代，我是怎么把 Mole 做成一款「慢产品」的？",
-    "url": "https://sspai.com/post/118512",
-    "summary": "距离写完上一篇在少数派发的《从开源清理工具到付费Mac应用，用户教会了我如何做产品》已经过去两个多月。这段时间里，Mole从1.13一路发到了1.19，加上了AI工具清理和系统数据清理，Windows ...查看全文",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T03:35:48.000Z",
-    "collectedAt": "2026-11-16T20:16:12.367Z",
-    "heat": 10,
-    "tags": [
-      "AI",
-      "工具",
-      "变现"
-    ]
-  },
-  {
-    "id": "3360c4bac31dbf75",
-    "channel": "github",
-    "title": "zephyr4123/snug",
-    "url": "https://github.com/zephyr4123/snug",
-    "summary": "让远程 Mac 在任意设备上获得原生级体验。专为 UU远程 打造的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make UU Remote native on any device: a dedicated screen for every phone, tablet and computer, with native touch gestures and an App Library.",
-    "points": 1090,
-    "comments": 0,
-    "publishedAt": "2026-11-13T03:26:21Z",
-    "collectedAt": "2026-11-19T20:26:24.795Z",
-    "heat": 51,
-    "tags": [
-      "工具"
-    ],
-    "author": "Swift"
-  },
-  {
-    "id": "7e4a9fc0b12e8905",
-    "channel": "huggingface",
-    "title": "meituan-longcat/LongCat-Video-Avatar-1.6",
-    "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6",
-    "summary": "4,083 下载 · 463 喜欢",
-    "points": 463,
-    "comments": 0,
-    "publishedAt": "2026-11-13T02:45:33.000Z",
-    "collectedAt": "2026-11-23T20:03:52.649Z",
-    "heat": 44,
-    "tags": []
-  },
-  {
-    "id": "9409327a859ca300",
-    "channel": "reddit",
-    "title": "📄 Ever had an ID, visa or passport expire without noticing? I built a free app to stop that",
-    "url": "https://www.reddit.com/r/SideProject/comments/1xuw4t7/ever_had_an_id_visa_or_passport_expire_without/",
-    "summary": "Expiry dates are easy to forget until one of them causes a problem 😅 Awraqi (أوراقي) keeps all your important papers in one place: - 🪪 27 document templates: IDs, visas, passport…",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T02:33:28.000Z",
-    "collectedAt": "2026-11-13T09:24:42.439Z",
-    "heat": 3,
-    "tags": [
-      "工具"
-    ]
-  },
-  {
-    "id": "35b5424f81cbbf94",
-    "channel": "producthunt",
-    "title": "Intelligent Eyewear",
-    "url": "https://www.producthunt.com/products/sumsung",
-    "summary": "Discussion | Link",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T02:23:37.000Z",
-    "collectedAt": "2026-11-17T04:25:06.704Z",
-    "heat": 1,
-    "tags": []
-  },
-  {
-    "id": "4ba45f2a22df37d3",
-    "channel": "reddit",
-    "title": "Trade Winds – my take on a Mini Motorways-inspired game about world trade, free to play in your browser for the demo",
-    "url": "https://www.reddit.com/r/SideProject/comments/1xuvs0g/trade_winds_my_take_on_a_mini_motorwaysinspired/",
-    "summary": "I really enjoy the way Mini Motorways turns drawing a few connections into a network you’re constantly trying to keep working. I wanted to explore that idea with goods and producti…",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T02:16:27.000Z",
-    "collectedAt": "2026-11-13T09:24:42.439Z",
-    "heat": 3,
-    "tags": [
-      "趣味"
-    ]
-  },
-  {
-    "id": "7ae8ceaacce8cc7a",
-    "channel": "producthunt",
-    "title": "Replicate",
-    "url": "https://www.producthunt.com/products/replicate-10",
-    "summary": "Discussion | Link",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T02:06:54.000Z",
-    "collectedAt": "2026-11-14T06:04:10.999Z",
-    "heat": 1,
-    "tags": []
-  },
-  {
-    "id": "b26266d09c4db162",
-    "channel": "reddit",
-    "title": "Tired of guessing Chinese characters, so I built my own keyboard",
-    "url": "https://www.reddit.com/r/SideProject/comments/1xuvcfu/tired_of_guessing_chinese_characters_so_i_built/",
-    "summary": "I’m learning Chinese, and one of my biggest frustrations is texting. I can understand some Chinese and know how to pronounce quite a few words, but I still struggle to recognize an…",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T01:55:30.000Z",
-    "collectedAt": "2026-11-13T09:24:42.439Z",
-    "heat": 3,
-    "tags": [
-      "教程"
-    ]
-  },
-  {
-    "id": "7aa03404d25518e5",
-    "channel": "producthunt",
-    "title": "Pocket Studio for Supabase",
-    "url": "https://www.producthunt.com/products/pocket-studio-for-supabase",
-    "summary": "Discussion | Link",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T01:38:33.000Z",
-    "collectedAt": "2026-11-14T06:04:10.999Z",
-    "heat": 1,
-    "tags": []
-  },
-  {
-    "id": "338fa48403b72969",
-    "channel": "producthunt",
-    "title": "WHOOP Humans",
-    "url": "https://www.producthunt.com/products/whoop",
-    "summary": "Discussion | Link",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T01:35:46.000Z",
-    "collectedAt": "2026-11-14T06:04:10.999Z",
-    "heat": 1,
-    "tags": []
-  },
-  {
-    "id": "22b9405640d3ef63",
-    "channel": "v2ex",
-    "title": "如果用命令行访问 V 站来摸鱼，隐蔽性会高一些吗？",
-    "url": "https://www.v2ex.com/t/1256672",
-    "summary": "写了个 V2EX 终端客户端，叫 v2term 。远看像在和 Codex 、Claude Code 对话，走近了能不能糊弄过去，就不好说了\r\n\r\n页面长这样：\r\n\r\n| V2EX 网页 | v2term |\r\n| --- | --- |\r\n| ![V2EX 的 Go 节点帖子列表]( https://raw.githu",
-    "author": "synrise",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T00:56:10.000Z",
-    "collectedAt": "2026-11-13T00:59:32.310Z",
-    "heat": 3,
-    "tags": [
-      "AI"
-    ]
-  },
-  {
-    "id": "fcf40a7eeb63bc16",
-    "channel": "v2ex",
-    "title": "搞点抽象，奶家人集合，一个奶蛙 meme 网站:naiwa.meme",
-    "url": "https://www.v2ex.com/t/1256670",
-    "summary": "\"生母弃我，胞兄厌我，世人笑我，似龙非龙，似蛙非蛙，我是奶蛙”！\r\n\r\n\r\n最近被奶蛙这个梗刷屏了，天天看奶蛙二创停不下来。那干脆 Vib 一个奶蛙的网站。\r\n\r\nhttps://naiwa.meme/\r\n\r\n网站很简单，收集互联网上关于奶家人的表情包，壁纸，视频和二创，有空就更新上传一下。\r\n\r\n目前还没有时间天天更",
-    "author": "Funcin",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T00:51:28.000Z",
-    "collectedAt": "2026-11-13T00:59:32.310Z",
-    "heat": 3,
-    "tags": [
-      "AI"
-    ]
-  },
-  {
-    "id": "dadb693494546157",
-    "channel": "sspai",
-    "title": "派早报：英伟达 CEO 黄仁勋宣布辞职等",
-    "url": "https://sspai.com/post/118966",
-    "summary": "2026 年金摇杆奖获奖名单公布，Apex Compute 推出跨平台 AI 帧生成技术 ANR 等。查看全文",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T00:48:17.000Z",
-    "collectedAt": "2026-11-16T20:16:12.367Z",
-    "heat": 3,
-    "tags": [
-      "AI"
-    ]
-  },
-  {
-    "id": "a2121c9fed6cace5",
-    "channel": "v2ex",
-    "title": "大盘云图 dpyt.org 盯盘复盘好助手",
-    "url": "https://www.v2ex.com/t/1256664",
-    "summary": "放进收藏夹，盘中盘后看一眼，全市场全景浏览，板块表现一目了然。。\r\n\r\n最近对速度做了提升优化，手机端支持也顺畅..\r\n\r\n ![]( https://i.imgur.com/cHnSPdH.jpeg) \r\n \r\n还需要什么功能，我来搓... \r\n \r\n\r\ndpyt.org",
-    "author": "laojuelv",
-    "points": 2,
-    "comments": 2,
-    "publishedAt": "2026-11-13T00:31:42.000Z",
-    "collectedAt": "2026-11-13T00:59:32.310Z",
-    "heat": 32,
-    "tags": []
-  },
-  {
-    "id": "3ca793687cf803c2",
-    "channel": "ruanyf",
-    "title": "docs: release issue 419",
-    "url": "https://github.com/ruanyf/weekly/commit/d09cdac3791bd6da36f7fe71d31949d3a051322d",
-    "summary": "科技爱好者周刊：工具、文章与开源项目精选",
-    "author": "ruanyf",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T00:17:47Z",
-    "collectedAt": "2026-11-26T21:22:34.885Z",
-    "heat": 7,
-    "tags": [
-      "工具",
-      "开源"
-    ]
-  },
-  {
-    "id": "a49fd02deff54818",
-    "channel": "tldr",
-    "title": "Gemini 4 Hydrogen 🚀, self-hosted Claude agents 🔒, Replit agent commerce 🛒",
-    "url": "https://tldr.tech/ai/2026-11-13",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-13T00:00:00.000Z",
-    "collectedAt": "2026-11-19T10:09:26.693Z",
-    "heat": 7,
-    "tags": [
-      "AI",
-      "开源"
-    ]
-  },
-  {
-    "id": "7b0a2e40eceac72f",
-    "channel": "producthunt",
-    "title": "Laurence",
-    "url": "https://www.producthunt.com/products/laurence",
-    "summary": "Discussion | Link",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-12T23:52:35.000Z",
-    "collectedAt": "2026-11-16T20:16:11.235Z",
-    "heat": 1,
-    "tags": []
   }
 ]
